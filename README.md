@@ -30,7 +30,7 @@ Releases are signed. Morphe Manager remembers the signing key and refuses a bund
 ## Supported patches
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.0.0-dev.1](https://github.com/Just-a-lurker/messenger-morphe-patches/releases/tag/v1.0.0-dev.1)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;6 patches total
+> **[v1.0.0](https://github.com/Just-a-lurker/messenger-morphe-patches/releases/tag/v1.0.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;6 patches total
 <details open>
 <summary>📦 Messenger&nbsp;&nbsp;•&nbsp;&nbsp;6 patches</summary>
 <br>
