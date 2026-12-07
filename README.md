@@ -17,9 +17,15 @@ Every patch is enabled by default and has no runtime settings. They target Messe
 
 Use the standalone Messenger `589.0.0.118.98` APK (`arm64-v8a`, `nodpi`).
 
-1. Install [Morphe](https://morphe.software).
-2. Add this repo's patch bundle URL in Morphe, or pick the `.mpp` from [Releases](https://github.com/Just-a-lurker/messenger-morphe-patches/releases).
-3. Select the Messenger APK and apply the patches.
+Click the button below, or manually add this repo URL to Morphe Manager: `https://github.com/Just-a-lurker/messenger-morphe-patches`
+
+<a href="https://morphe.software/add-source?github=Just-a-lurker/messenger-morphe-patches">
+  <img src=".github/assets/add-to-morphe.svg" alt="Add to Morphe" height="48">
+</a>
+
+Then open Messenger on Morphe Manager's **Apps** tab, tap **Patch**, and install the result. You can also download the `.mpp` directly from [Releases](https://github.com/Just-a-lurker/messenger-morphe-patches/releases).
+
+Releases are signed. Morphe Manager remembers the signing key and refuses a bundle that was changed or swapped after publication.
 
 ## Supported patches
 
