@@ -17,16 +17,42 @@ Every patch is enabled by default and has no runtime settings. They target Messe
 
 Use the standalone Messenger `589.0.0.118.98` APK (`arm64-v8a`, `nodpi`).
 
-1. Install [Morphe](https://morphe.software).
-2. Add this repo's patch bundle URL in Morphe, or pick the `.mpp` from [Releases](https://github.com/Just-a-lurker/messenger-morphe-patches/releases).
-3. Select the Messenger APK and apply the patches.
+Click the button below, or manually add this repo URL to Morphe Manager: `https://github.com/Just-a-lurker/messenger-morphe-patches`
+
+<a href="https://morphe.software/add-source?github=Just-a-lurker/messenger-morphe-patches">
+  <img src=".github/assets/add-to-morphe.svg" alt="Add to Morphe" height="48">
+</a>
+
+Then open Messenger on Morphe Manager's **Apps** tab, tap **Patch**, and install the result. You can also download the `.mpp` directly from [Releases](https://github.com/Just-a-lurker/messenger-morphe-patches/releases).
+
+Releases are signed. Morphe Manager remembers the signing key and refuses a bundle that was changed or swapped after publication.
 
 ## Supported patches
 
 <!-- PATCHES_START EXPANDED -->
-| Supported version |
-| :---: |
+> **[v1.0.0-dev.1](https://github.com/Just-a-lurker/messenger-morphe-patches/releases/tag/v1.0.0-dev.1)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;6 patches total
+<details open>
+<summary>📦 Messenger&nbsp;&nbsp;•&nbsp;&nbsp;6 patches</summary>
+<br>
+
+**Package name:** `com.facebook.orca`
+
+**🎯 Supported versions:**
+
 | 589.0.0.118.98 |
+| :---: |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Block ad telemetry](#block-ad-telemetry) | Stops Messenger's Limit Ad Tracking reports, advertiser-ID GraphQL uploads, Privacy Sandbox attribution pings, and ad impression lifecycle tracking. |  |
+| [Disable Audience Network](#disable-audience-network) | Disables Audience Network components in Messenger's manifest so third-party ad SDK activities cannot start. |  |
+| [Hide business and marketing ads](#hide-business-and-marketing-ads) | Disables Messenger marketing messages, business marketing messaging, Click-to-Messenger ad context banners, and professional-mode ad creation entry points. |  |
+| [Hide inbox and thread promotions](#hide-inbox-and-thread-promotions) | Hides quick-promotion banners in Messenger's thread list and thread view, growth promotion units, Active Now and storage upsell banners, ad creation prompts, and Marketplace promos. |  |
+| [Install beside Meta's apps](#install-beside-meta-s-apps) | Lets stock Facebook, Facebook Lite, Business Suite and Workplace install and update beside this re-signed Messenger. Without it, Android refuses one of them because they share two permissions with Messenger. Works as soon as you patch it in, with no switch. |  |
+| [Remove QuickSnap](#remove-quicksnap) | Removes Messenger's Locket-style ephemeral photo sharing (QuickSnap / Instants / S'more) from the inbox tray, corner peek, toolbar, home drawer, jewels, widgets, and push notifications. |  |
+
+</details>
+
 <!-- PATCHES_END -->
 
 ## License
