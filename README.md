@@ -30,9 +30,29 @@ Releases are signed. Morphe Manager remembers the signing key and refuses a bund
 ## Supported patches
 
 <!-- PATCHES_START EXPANDED -->
-| Supported version |
-| :---: |
+> **[v1.0.0-dev.1](https://github.com/Just-a-lurker/messenger-morphe-patches/releases/tag/v1.0.0-dev.1)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;6 patches total
+<details open>
+<summary>📦 Messenger&nbsp;&nbsp;•&nbsp;&nbsp;6 patches</summary>
+<br>
+
+**Package name:** `com.facebook.orca`
+
+**🎯 Supported versions:**
+
 | 589.0.0.118.98 |
+| :---: |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Block ad telemetry](#block-ad-telemetry) | Stops Messenger's Limit Ad Tracking reports, advertiser-ID GraphQL uploads, Privacy Sandbox attribution pings, and ad impression lifecycle tracking. |  |
+| [Disable Audience Network](#disable-audience-network) | Disables Audience Network components in Messenger's manifest so third-party ad SDK activities cannot start. |  |
+| [Hide business and marketing ads](#hide-business-and-marketing-ads) | Disables Messenger marketing messages, business marketing messaging, Click-to-Messenger ad context banners, and professional-mode ad creation entry points. |  |
+| [Hide inbox and thread promotions](#hide-inbox-and-thread-promotions) | Hides quick-promotion banners in Messenger's thread list and thread view, growth promotion units, Active Now and storage upsell banners, ad creation prompts, and Marketplace promos. |  |
+| [Install beside Meta's apps](#install-beside-meta-s-apps) | Lets stock Facebook, Facebook Lite, Business Suite and Workplace install and update beside this re-signed Messenger. Without it, Android refuses one of them because they share two permissions with Messenger. Works as soon as you patch it in, with no switch. |  |
+| [Remove QuickSnap](#remove-quicksnap) | Removes Messenger's Locket-style ephemeral photo sharing (QuickSnap / Instants / S'more) from the inbox tray, corner peek, toolbar, home drawer, jewels, widgets, and push notifications. |  |
+
+</details>
+
 <!-- PATCHES_END -->
 
 ## License
